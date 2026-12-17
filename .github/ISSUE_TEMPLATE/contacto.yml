@@ -1,0 +1,38 @@
+name: Contacto / Contact
+description: Preguntas o solicitudes sobre privacidad o sobre una app · Privacy questions or requests about an app
+labels: [contacto]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **Las incidencias son públicas.** No escribas datos personales (correo, teléfono, matrícula, VIN, PIN, contraseñas…).
+        Si necesitas compartir algo privado, indícalo y te propondremos un canal privado.
+
+        ⚠️ **Issues are public.** Do not include personal data (email, phone, plate, VIN, PIN, passwords…).
+        If you need to share something private, say so and we will suggest a private channel.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - DataPlug Bridge for HA
+        - Vertedero Cero
+        - Otra / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo / Type
+      options:
+        - Pregunta sobre privacidad / Privacy question
+        - Ejercicio de derechos (RGPD) / Data rights request (GDPR)
+        - Otro / Other
+    validations:
+      required: true
+  - type: textarea
+    id: mensaje
+    attributes:
+      label: Mensaje / Message
+    validations:
+      required: true
