@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Apps de Ramon Balaguer</title>
+<meta name="description" content="Política de privacidad de las aplicaciones publicadas por Ramon Balaguer: DataPlug Bridge for HA y Vertedero Cero.">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1b; --muted:#5b5a56; --bg:#fcfcfb; --card:#f2f1ee; --accent:#1b4f8a; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f0efec; --muted:#c3c2b7; --bg:#1a1a19; --card:#262625; --accent:#7fb2ec; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { margin-top: 2.2em; border-bottom: 1px solid var(--card); padding-bottom: 4px; }
+  h3 { margin-bottom: 4px; }
+  .muted { color: var(--muted); }
+  .app { background: var(--card); border-radius: 10px; padding: 4px 20px 12px; margin: 18px 0; }
+  a { color: var(--accent); }
+  nav a { margin-right: 14px; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--bg); vertical-align: top; }
+</style>
+</head>
+<body>
+<main>
+<h1>Política de privacidad</h1>
+<p class="muted">Aplicaciones publicadas por <strong>Ramon Balaguer</strong> · Última actualización: 17 de diciembre de 2026</p>
+<nav><a href="#comun">Principios comunes</a><a href="#dataplug-bridge">DataPlug Bridge for HA</a><a href="#vertedero-cero">Vertedero Cero</a><a href="#english">English</a></nav>
+
+<h2 id="comun">Principios comunes</h2>
+<ul>
+  <li><strong>Responsable:</strong> Ramon Balaguer, desarrollador independiente.</li>
+  <li><strong>Sin servidores propios:</strong> ninguna de estas apps envía tus datos a servidores del desarrollador. El desarrollador no recibe datos personales tuyos.</li>
+  <li>Cuando una app usa servicios de terceros (por ejemplo, anuncios o pagos de Google), se indica en su sección, junto con qué datos tratan esos servicios.</li>
+  <li><strong>Datos en tu dispositivo:</strong> los datos que guarda cada app se quedan en el almacenamiento privado de tu móvil. Se eliminan al borrar los datos de la app o al desinstalarla.</li>
+  <li><strong>Menores:</strong> las apps no están dirigidas a menores de 13 años y no recogen a sabiendas datos de menores.</li>
+  <li><strong>Tus derechos:</strong> puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad (RGPD) escribiendo por el canal de contacto. Para los datos que tratan terceros (Google), consulta también sus políticas.</li>
+  <li><strong>Cambios:</strong> si esta política cambia, se actualizará esta página y su fecha.</li>
+  <li><strong>Contacto:</strong> abre una incidencia en <a href="https://github.com/Ramon-Balaguer/privacy/issues">github.com/Ramon-Balaguer/privacy/issues</a>.</li>
+</ul>
+
+<h2>Aplicaciones</h2>
+
+<section class="app" id="dataplug-bridge">
+<h3>DataPlug Bridge for HA</h3>
+<p class="muted">Paquete <code>es.rbalaguer.dataplug</code> · <a href="https://github.com/Ramon-Balaguer/myseat-dataplug-to-homeassistant">código abierto</a></p>
+<p>Lee datos de tu propio coche mediante un adaptador DataPlug (OBD Bluetooth) y los envía al servidor MQTT que tú configuras, normalmente tu propio Home Assistant.</p>
+<table>
+  <tr><th>Datos</th><th>Uso</th><th>Dónde van</th></tr>
+  <tr><td>Datos del vehículo (kilometraje, combustible, autonomía, consumo, velocidad, temperaturas, batería, revisiones…)</td><td>Mostrarlos en la app, guardar su histórico y enviarlos a tu servidor</td><td>Tu móvil y <strong>solo</strong> el servidor MQTT que configuras</td></tr>
+  <tr><td>Ajustes: BT PIN del DataPlug, Bluetooth del coche, dirección, usuario y contraseña del servidor MQTT</td><td>Conectarse al DataPlug y a tu servidor</td><td>Solo tu móvil</td></tr>
+</table>
+<p>No hay cuentas, analítica, anuncios, informes de errores ni SDK de terceros que recojan datos. Permisos: <em>dispositivos cercanos</em> (Bluetooth, para el DataPlug y para detectar el coche), <em>notificaciones</em> (aviso mientras está conectada), <em>asociación de dispositivo</em> (arranque automático al subir al coche) e <em>Internet</em> (para llegar a tu servidor).</p>
+</section>
+
+<section class="app" id="vertedero-cero">
+<h3>Vertedero Cero</h3>
+<p class="muted">Paquete <code>es.rbalaguer.vertederocero</code></p>
+<p>Juego para móvil. La partida se guarda solo en tu dispositivo.</p>
+<table>
+  <tr><th>Servicio</th><th>Qué datos trata</th><th>Para qué</th></tr>
+  <tr><td><strong>Google AdMob</strong> (anuncios con recompensa, opcionales)</td><td>Identificador de publicidad del dispositivo, dirección IP, información del dispositivo y de interacción con los anuncios</td><td>Mostrar anuncios, medirlos y prevenir el fraude. En el EEE, Reino Unido y Suiza se pide tu consentimiento con el formulario de Google (UMP) y puedes elegir anuncios no personalizados.</td></tr>
+  <tr><td><strong>Google Play Billing</strong> (compra «Planta 24 h»)</td><td>Datos de la compra, gestionados por Google Play</td><td>Procesar el pago y restaurar la compra al reinstalar. El desarrollador no ve tus datos de pago.</td></tr>
+  <tr><td>Guardado de la partida</td><td>Progreso del juego</td><td>Solo en tu móvil</td></tr>
+</table>
+<p>Más información: <a href="https://policies.google.com/privacy">Política de privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos de las apps de sus socios</a>. Puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android.</p>
+</section>
+
+<h2 id="english">English summary</h2>
+<p>Apps published by Ramon Balaguer do not send personal data to any server of the developer.</p>
+<ul>
+  <li><strong>DataPlug Bridge for HA</strong> reads data from your own car through a DataPlug OBD Bluetooth dongle and sends it only to the MQTT server you configure (usually your own Home Assistant). Settings and history stay on your phone. No accounts, analytics, ads or third‑party data collection.</li>
+  <li><strong>Vertedero Cero</strong> (game) stores progress on your device. Optional rewarded ads are served by Google AdMob, which processes the advertising ID, IP address and device/interaction data to serve and measure ads (with consent in the EEA/UK/CH). The optional in‑app purchase is processed by Google Play Billing.</li>
+</ul>
+<p>Data stored by an app is deleted when you clear its data or uninstall it. Contact: <a href="https://github.com/Ramon-Balaguer/privacy/issues">GitHub issues</a>.</p>
+</main>
+</body>
+</html>
